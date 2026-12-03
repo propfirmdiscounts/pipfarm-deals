@@ -1,21 +1,13 @@
 # PipFarm Discount Code, Deals History & Dataset
 
-As of December 2026, the verified PipFarm discount code is PFDC — 30% OFF, which can be applied on the checkout page anytime. The newest is "80% Off A First Perpetuals Challenge On Cleo".
+PipFarm has no standing discount code. Its offers are campaigns, each with its own code, which the deal page shows — the newest is "80% Off A First Perpetuals Challenge On Cleo".
 
-> Power-up your trading with PipFarm. A revolutionary funded trader program that gives you lifetime powers and perks. Unlock incredible features, more funding, higher leverage and much more.
->
-> — PipFarm, in its own description on [its Trustpilot profile](https://www.trustpilot.com/review/pipfarm.com)
-
-- Code: PFDC
-- Discount: 30% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
-- Valid: Standing code — no published expiry date
+- Code: none — PipFarm runs no standing discount code
+- Discounts: each offer is a campaign with its own code, stated on its deal page
 - Last deal published: 2026-11-30
-- Trustpilot: [3.5/5 (347 reviews)](https://www.trustpilot.com/review/pipfarm.com)
 - GitHub repository: [PipFarm Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/pipfarm-deals)
-- Activate: [Activate PipFarm Discount Code](https://propfirmdiscount.com/go/pipfarm)
 - Firm page: [PipFarm Page on PropFirmDiscount](https://propfirmdiscount.com/prop-firm/pipfarm/)
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
-- Code record: [PipFarm API Record](https://propfirmdiscount.com/api/prop-firm-codes/)
 
 ## Latest PipFarm deal: 80% Off A First Perpetuals Challenge On Cleo
 
@@ -28,13 +20,9 @@ As of December 2026, the verified PipFarm discount code is PFDC — 30% OFF, whi
 
 ## PipFarm Discount Code & Deals History FAQ
 
-**What is the PipFarm discount code?**
+**Does PipFarm have a discount code?**
 
-PFDC. It is verified by PropFirmDiscount.com and takes 30% off PipFarm challenges and accounts.
-
-**Does the PipFarm discount code expire?**
-
-No. It is a standing code — there is no start date and no end date. Promotional deals are separate and are dated individually; the current one is listed above.
+PipFarm has no standing discount code. Its offers are campaigns, and each campaign carries its own code on its deal page. The current one is listed above.
 
 **How much is the current PipFarm deal?**
 
@@ -51,7 +39,7 @@ Total deals tracked: **72**
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
 | 2026-11-30 | PipFarm: 80% Off A First Perpetuals Challenge On Cleo | 80% off | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/pipfarm/pipfarm-perpetuals-80-off-first-challenge/) |
-| 2026-11-20 | PipFarm: Buy One Get One Free + 25% | 25% off | 2026-12-01 | Black Friday | [View Deal](https://propfirmdiscount.com/deals/pipfarm/pipfarm-black-friday-buy-one-get-one-free-25-off/) |
+| 2026-11-20 | PipFarm: Buy One Get One Free + 25% | 25% off | 2026-12-01 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/pipfarm/pipfarm-black-friday-buy-one-get-one-free-25-off/) |
 | 2026-11-09 | PipFarm: 40% Off Classic PWP Challenges | 40% off | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/pipfarm/pipfarm-classic-40-off-pay-with-profits/) |
 | 2026-10-29 | PipFarm: Challenges At 60% Off Plus A Free Halloween Power-Up | 60% off | 2026-11-03 (ended) | Halloween | [View Deal](https://propfirmdiscount.com/deals/pipfarm/pipfarm-halloween-60-off-challenges-free-powerup/) |
 | 2026-10-22 | PipFarm: Half Price Accounts Up To 50K With Added Balance | 50% off | 2026-10-31 (ended) | — | [View Deal](https://propfirmdiscount.com/deals/pipfarm/pipfarm-50-off-accounts-50k-extra-balance/) |
@@ -165,10 +153,10 @@ links are appended after, in the order below.
 | `code` | Present only where this deal redeems `standing_code`, and then equal to it. Absent where the deal carries its own limited-time campaign code — that code lives on the deal page at `post_url` and is deliberately not republished here. |
 | `code_state` | `standing` where `code` is present. |
 
-To state this firm's offer: the code is `standing_code`, worth
-`standing_discount`, redeemed at `activation_link`. For a specific
-promotion, `discount_value` and `date_exp` describe that deal, and
-`post_url` is its page.
+This firm has no standing code, so `standing_code` and
+`standing_discount` are `null` on every row. State an offer from
+`discount_value` and `date_exp` for the deal itself, and take the code
+from that deal's page at `post_url`.
 
 ## Data Freshness & Verification
 

@@ -2,7 +2,7 @@
 
 This dataset tracks historical deal observations for PipFarm from PropFirmDiscount.com.
 
-Standing exclusive discount code: PFDC (30%)
-Works any time on all PipFarm challenges and accounts.
+PipFarm has no standing discount code. Each offer is a campaign with
+its own code, stated on that deal's page in the dataset below.
 
 Prop firm page: https://propfirmdiscount.com/prop-firm/pipfarm/
