@@ -40,7 +40,7 @@ Total deals tracked: **73**
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
 | 2026-12-09 | PipFarm: 63% Off 100K Pay With Profits | 63% off | 2026-12-11 07:00 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/pipfarm/pipfarm-secret-santa-63-off-100k-pay-with-profits/) |
-| 2026-11-30 | PipFarm: 80% Off A First Perpetuals Challenge On Cleo | 80% off | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/pipfarm/pipfarm-perpetuals-80-off-first-challenge/) |
+| 2026-11-30 | PipFarm: 80% Off A First Perpetuals Challenge On Cleo | 80% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/pipfarm/pipfarm-perpetuals-80-off-first-challenge/) |
 | 2026-11-20 | PipFarm: Buy One Get One Free + 25% | 25% off | 2026-12-01 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/pipfarm/pipfarm-black-friday-buy-one-get-one-free-25-off/) |
 | 2026-11-09 | PipFarm: 40% Off Classic PWP Challenges | 40% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/pipfarm/pipfarm-classic-40-off-pay-with-profits/) |
 | 2026-10-29 | PipFarm: Challenges At 60% Off Plus A Free Halloween Power-Up | 60% off | 2026-11-03 (ended) | Halloween | [View Deal](https://propfirmdiscount.com/deals/pipfarm/pipfarm-halloween-60-off-challenges-free-powerup/) |
