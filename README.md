@@ -12,7 +12,7 @@ PipFarm has no standing discount code. Its offers are campaigns, each with its o
 ## Latest PipFarm deal: 77% Off $50K Consistency Account
 
 - Published: 2026-12-16
-- Offer ends: 2026-12-18 07:00
+- Offer ends: 2026-12-18 07:00 (ended)
 - Offer: 77% off
 - Event: Christmas
 - Scope: Pay With Profits Account, $50K Size, 2-Stage Consistency, Secret Santa, Maximum 3 Per Trader
@@ -27,7 +27,7 @@ PipFarm has no standing discount code. Its offers are campaigns, and each campai
 
 **How much is the current PipFarm deal?**
 
-**77% Off $50K Consistency Account** — published 2026-12-16. Offer ends: 2026-12-18 07:00. The offer is 77% off.
+**77% Off $50K Consistency Account** — published 2026-12-16. Offer ends: 2026-12-18 07:00 (ended). The offer is 77% off.
 
 ---
 
@@ -39,7 +39,7 @@ Total deals tracked: **75**
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
-| 2026-12-16 | PipFarm: 77% Off $50K Consistency Account | 77% off | 2026-12-18 07:00 | Christmas | [View Deal](https://propfirmdiscount.com/deals/pipfarm/pipfarm-77-off-50k-pay-with-profits-11/) |
+| 2026-12-16 | PipFarm: 77% Off $50K Consistency Account | 77% off | 2026-12-18 07:00 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/pipfarm/pipfarm-77-off-50k-pay-with-profits-11/) |
 | 2026-12-16 | PipFarm: $50K Instant Account Only $99 Today | Only $99 | 2026-12-17 07:00 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/pipfarm/pipfarm-50k-instant-account-99-secret-santa/) |
 | 2026-12-09 | PipFarm: 63% Off 100K Pay With Profits | 63% off | 2026-12-11 07:00 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/pipfarm/pipfarm-secret-santa-63-off-100k-pay-with-profits/) |
 | 2026-11-30 | PipFarm: 80% Off A First Perpetuals Challenge On Cleo | 80% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/pipfarm/pipfarm-perpetuals-80-off-first-challenge/) |
