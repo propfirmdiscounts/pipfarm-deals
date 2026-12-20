@@ -1,23 +1,23 @@
 # PipFarm Discount Code, Deals History & Dataset
 
-PipFarm has no standing discount code. Its offers are campaigns, each with its own code, which the deal page shows — the newest is "77% Off $50K Consistency Account".
+PipFarm has no standing discount code. Its offers are campaigns, each with its own code, which the deal page shows — the newest is "Christmas 30% Off and Second Account Free".
 
 - Code: none — PipFarm runs no standing discount code
 - Discounts: each offer is a campaign with its own code, stated on its deal page
-- Last deal published: 2026-12-16
+- Last deal published: 2026-12-20
 - GitHub repository: [PipFarm Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/pipfarm-deals)
 - Firm page: [PipFarm Page on PropFirmDiscount](https://propfirmdiscount.com/prop-firm/pipfarm/)
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 
-## Latest PipFarm deal: 77% Off $50K Consistency Account
+## Latest PipFarm deal: Christmas 30% Off and Second Account Free
 
-- Published: 2026-12-16
-- Offer ends: 2026-12-18 07:00 (ended)
-- Offer: 77% off
+- Published: 2026-12-20
+- Offer ends: 2026-12-20 07:00
+- Offer: 30% off
 - Event: Christmas
-- Scope: Pay With Profits Account, $50K Size, 2-Stage Consistency, Secret Santa, Maximum 3 Per Trader
+- Scope: Any Challenge, Pay With Profits And Instant Account, Any Size And Add-Ons
 - Code: this deal carries its own limited-time campaign code, shown on the deal page below
-- Deal page: [PipFarm Deal Page](https://propfirmdiscount.com/deals/pipfarm/pipfarm-77-off-50k-pay-with-profits-11/)
+- Deal page: [PipFarm Deal Page](https://propfirmdiscount.com/deals/pipfarm/pipfarm-christmas-30-off-second-account-free/)
 
 ## PipFarm Discount Code & Deals History FAQ
 
@@ -27,18 +27,19 @@ PipFarm has no standing discount code. Its offers are campaigns, and each campai
 
 **How much is the current PipFarm deal?**
 
-**77% Off $50K Consistency Account** — published 2026-12-16. Offer ends: 2026-12-18 07:00 (ended). The offer is 77% off.
+**Christmas 30% Off and Second Account Free** — published 2026-12-20. Offer ends: 2026-12-20 07:00. The offer is 30% off.
 
 ---
 
 ## PipFarm Deals History
 
-Total deals tracked: **75**
+Total deals tracked: **76**
 
-### 2026 (52 deals)
+### 2026 (53 deals)
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
+| 2026-12-20 | PipFarm: Christmas 30% Off and Second Account Free | 30% off | 2026-12-20 07:00 | Christmas | [View Deal](https://propfirmdiscount.com/deals/pipfarm/pipfarm-christmas-30-off-second-account-free/) |
 | 2026-12-16 | PipFarm: 77% Off $50K Consistency Account | 77% off | 2026-12-18 07:00 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/pipfarm/pipfarm-77-off-50k-pay-with-profits-11/) |
 | 2026-12-16 | PipFarm: $50K Instant Account Only $99 Today | Only $99 | 2026-12-17 07:00 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/pipfarm/pipfarm-50k-instant-account-99-secret-santa/) |
 | 2026-12-09 | PipFarm: 63% Off 100K Pay With Profits | 63% off | 2026-12-11 07:00 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/pipfarm/pipfarm-secret-santa-63-off-100k-pay-with-profits/) |
