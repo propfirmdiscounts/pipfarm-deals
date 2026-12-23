@@ -1,23 +1,23 @@
 # PipFarm Discount Code, Deals History & Dataset
 
-PipFarm has no standing discount code. Its offers are campaigns, each with its own code, which the deal page shows — the newest is "$10K Instant 89% Off at $13".
+PipFarm has no standing discount code. Its offers are campaigns, each with its own code, which the deal page shows — the newest is "Holiday Bonus 50% Off Challenges".
 
 - Code: none — PipFarm runs no standing discount code
 - Discounts: each offer is a campaign with its own code, stated on its deal page
-- Last deal published: 2026-12-22
+- Last deal published: 2026-12-23
 - GitHub repository: [PipFarm Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/pipfarm-deals)
 - Firm page: [PipFarm Page on PropFirmDiscount](https://propfirmdiscount.com/prop-firm/pipfarm/)
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 
-## Latest PipFarm deal: $10K Instant 89% Off at $13
+## Latest PipFarm deal: Holiday Bonus 50% Off Challenges
 
-- Published: 2026-12-22
-- Offer ends: 2026-12-24
-- Offer: Only $13
+- Published: 2026-12-23
+- Offer ends: 2027-01-02
+- Offer: 50% off
 - Event: Christmas
-- Scope: $10K Instant Account, Secret Santa Christmas Ticket
+- Scope: Any Challenge
 - Code: this deal carries its own limited-time campaign code, shown on the deal page below
-- Deal page: [PipFarm Deal Page](https://propfirmdiscount.com/deals/pipfarm/pipfarm-10k-instant-13-christmas-89-off/)
+- Deal page: [PipFarm Deal Page](https://propfirmdiscount.com/deals/pipfarm/pipfarm-holiday-bonus-50-off-any-challenge/)
 
 ## PipFarm Discount Code & Deals History FAQ
 
@@ -27,18 +27,19 @@ PipFarm has no standing discount code. Its offers are campaigns, and each campai
 
 **How much is the current PipFarm deal?**
 
-**$10K Instant 89% Off at $13** — published 2026-12-22. Offer ends: 2026-12-24. The offer is Only $13.
+**Holiday Bonus 50% Off Challenges** — published 2026-12-23. Offer ends: 2027-01-02. The offer is 50% off.
 
 ---
 
 ## PipFarm Deals History
 
-Total deals tracked: **78**
+Total deals tracked: **79**
 
-### 2026 (55 deals)
+### 2026 (56 deals)
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
+| 2026-12-23 | PipFarm: Holiday Bonus 50% Off Challenges | 50% off | 2027-01-02 | Christmas | [View Deal](https://propfirmdiscount.com/deals/pipfarm/pipfarm-holiday-bonus-50-off-any-challenge/) |
 | 2026-12-22 | PipFarm: $10K Instant 89% Off at $13 | Only $13 | 2026-12-24 | Christmas | [View Deal](https://propfirmdiscount.com/deals/pipfarm/pipfarm-10k-instant-13-christmas-89-off/) |
 | 2026-12-22 | PipFarm: Christmas 50% Off, 50% Credit Back | 50% off | 2026-12-23 | Christmas | [View Deal](https://propfirmdiscount.com/deals/pipfarm/pipfarm-christmas-50-off-50-cashback-credit/) |
 | 2026-12-20 | PipFarm: Christmas 30% Off and Second Account Free | 30% off | 2026-12-20 07:00 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/pipfarm/pipfarm-christmas-30-off-second-account-free/) |
