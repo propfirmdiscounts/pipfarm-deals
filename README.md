@@ -1,22 +1,23 @@
 # PipFarm Discount Code, Deals History & Dataset
 
-PipFarm has no standing discount code. Its offers are campaigns, each with its own code, which the deal page shows — the newest is "Rank Free Upgrades You Choose".
+PipFarm has no standing discount code. Its offers are campaigns, each with its own code, which the deal page shows — the newest is "75% Off Every Account This Christmas Window".
 
 - Code: none — PipFarm runs no standing discount code
 - Discounts: each offer is a campaign with its own code, stated on its deal page
-- Last deal published: 2026-12-23
+- Last deal published: 2026-12-24
 - GitHub repository: [PipFarm Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/pipfarm-deals)
 - Firm page: [PipFarm Page on PropFirmDiscount](https://propfirmdiscount.com/prop-firm/pipfarm/)
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 
-## Latest PipFarm deal: Rank Free Upgrades You Choose
+## Latest PipFarm deal: 75% Off Every Account This Christmas Window
 
-- Published: 2026-12-23
-- Offer ends: Limited time
-- Offer: Free Rank Upgrades
-- Scope: Orders From 22 December 2026, Instant, One-Stage, Two-Stage, Pay With Profits And Perpetuals
+- Published: 2026-12-24
+- Offer ends: 2026-12-26 07:00
+- Offer: 75% off
+- Event: Christmas
+- Scope: Every Account
 - Code: this deal carries its own limited-time campaign code, shown on the deal page below
-- Deal page: [PipFarm Deal Page](https://propfirmdiscount.com/deals/pipfarm/pipfarm-rank-free-upgrades-30-day-pause/)
+- Deal page: [PipFarm Deal Page](https://propfirmdiscount.com/deals/pipfarm/pipfarm-75-off-everything-christmas-48-hours/)
 
 ## PipFarm Discount Code & Deals History FAQ
 
@@ -26,22 +27,23 @@ PipFarm has no standing discount code. Its offers are campaigns, and each campai
 
 **How much is the current PipFarm deal?**
 
-**Rank Free Upgrades You Choose** — published 2026-12-23. Offer ends: Limited time. The offer is Free Rank Upgrades.
+**75% Off Every Account This Christmas Window** — published 2026-12-24. Offer ends: 2026-12-26 07:00. The offer is 75% off.
 
 ---
 
 ## PipFarm Deals History
 
-Total deals tracked: **81**
+Total deals tracked: **82**
 
-### 2026 (58 deals)
+### 2026 (59 deals)
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
+| 2026-12-24 | PipFarm: 75% Off Every Account This Christmas Window | 75% off | 2026-12-26 07:00 | Christmas | [View Deal](https://propfirmdiscount.com/deals/pipfarm/pipfarm-75-off-everything-christmas-48-hours/) |
 | 2026-12-23 | PipFarm: Rank Free Upgrades You Choose | Free Rank Upgrades | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/pipfarm/pipfarm-rank-free-upgrades-30-day-pause/) |
 | 2026-12-23 | PipFarm: $20K Instant Account for $25 | $20K Instant for $25 | Limited time | Christmas | [View Deal](https://propfirmdiscount.com/deals/pipfarm/pipfarm-20k-instant-account-25-christmas/) |
 | 2026-12-23 | PipFarm: Holiday Bonus 50% Off Challenges | 50% off | 2027-01-02 | Christmas | [View Deal](https://propfirmdiscount.com/deals/pipfarm/pipfarm-holiday-bonus-50-off-any-challenge/) |
-| 2026-12-22 | PipFarm: $10K Instant 89% Off at $13 | Only $13 | 2026-12-24 | Christmas | [View Deal](https://propfirmdiscount.com/deals/pipfarm/pipfarm-10k-instant-13-christmas-89-off/) |
+| 2026-12-22 | PipFarm: $10K Instant 89% Off at $13 | Only $13 | 2026-12-24 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/pipfarm/pipfarm-10k-instant-13-christmas-89-off/) |
 | 2026-12-22 | PipFarm: Christmas 50% Off, 50% Credit Back | 50% off | 2026-12-23 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/pipfarm/pipfarm-christmas-50-off-50-cashback-credit/) |
 | 2026-12-20 | PipFarm: Christmas 30% Off and Second Account Free | 30% off | 2026-12-20 07:00 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/pipfarm/pipfarm-christmas-30-off-second-account-free/) |
 | 2026-12-16 | PipFarm: 77% Off $50K Consistency Account | 77% off | 2026-12-18 07:00 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/pipfarm/pipfarm-77-off-50k-pay-with-profits-11/) |
