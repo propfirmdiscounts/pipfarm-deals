@@ -1,23 +1,23 @@
 # PipFarm Discount Code, Deals History & Dataset
 
-PipFarm has no standing discount code. Its offers are campaigns, each with its own code, which the deal page shows — the newest is "75% Off Every Account This Christmas Window".
+PipFarm has no standing discount code. Its offers are campaigns, each with its own code, which the deal page shows — the newest is "Secret Santa, 80% Off 1-Step".
 
 - Code: none — PipFarm runs no standing discount code
 - Discounts: each offer is a campaign with its own code, stated on its deal page
-- Last deal published: 2026-12-24
+- Last deal published: 2026-12-26
 - GitHub repository: [PipFarm Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/pipfarm-deals)
 - Firm page: [PipFarm Page on PropFirmDiscount](https://propfirmdiscount.com/prop-firm/pipfarm/)
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 
-## Latest PipFarm deal: 75% Off Every Account This Christmas Window
+## Latest PipFarm deal: Secret Santa, 80% Off 1-Step
 
-- Published: 2026-12-24
-- Offer ends: 2026-12-26 07:00 (ended)
-- Offer: 75% off
+- Published: 2026-12-26
+- Offer ends: 2026-12-28 07:00
+- Offer: 80% off
 - Event: Christmas
-- Scope: Every Account
+- Scope: Pay With Profits 1-Step Challenges, Maximum 3 Per Trader, Cannot Be Combined With Other Offers, Cashback Or Xp
 - Code: this deal carries its own limited-time campaign code, shown on the deal page below
-- Deal page: [PipFarm Deal Page](https://propfirmdiscount.com/deals/pipfarm/pipfarm-75-off-everything-christmas-48-hours/)
+- Deal page: [PipFarm Deal Page](https://propfirmdiscount.com/deals/pipfarm/pipfarm-80-off-pay-with-profits-1-step-christmas/)
 
 ## PipFarm Discount Code & Deals History FAQ
 
@@ -27,18 +27,19 @@ PipFarm has no standing discount code. Its offers are campaigns, and each campai
 
 **How much is the current PipFarm deal?**
 
-**75% Off Every Account This Christmas Window** — published 2026-12-24. Offer ends: 2026-12-26 07:00 (ended). The offer is 75% off.
+**Secret Santa, 80% Off 1-Step** — published 2026-12-26. Offer ends: 2026-12-28 07:00. The offer is 80% off.
 
 ---
 
 ## PipFarm Deals History
 
-Total deals tracked: **82**
+Total deals tracked: **83**
 
-### 2026 (59 deals)
+### 2026 (60 deals)
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
+| 2026-12-26 | PipFarm: Secret Santa, 80% Off 1-Step | 80% off | 2026-12-28 07:00 | Christmas | [View Deal](https://propfirmdiscount.com/deals/pipfarm/pipfarm-80-off-pay-with-profits-1-step-christmas/) |
 | 2026-12-24 | PipFarm: 75% Off Every Account This Christmas Window | 75% off | 2026-12-26 07:00 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/pipfarm/pipfarm-75-off-everything-christmas-48-hours/) |
 | 2026-12-23 | PipFarm: Rank Free Upgrades You Choose | Free Rank Upgrades | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/pipfarm/pipfarm-rank-free-upgrades-30-day-pause/) |
 | 2026-12-23 | PipFarm: $20K Instant Account for $25 | $20K Instant for $25 | Limited time | Christmas | [View Deal](https://propfirmdiscount.com/deals/pipfarm/pipfarm-20k-instant-account-25-christmas/) |

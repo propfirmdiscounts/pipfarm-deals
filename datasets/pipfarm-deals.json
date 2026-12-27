@@ -1,5 +1,25 @@
 [
   {
+    "deal_id": 14249,
+    "title": "Secret Santa, 80% Off 1-Step",
+    "offer_type": "coupon",
+    "discount_value": "80%",
+    "scope": [
+      "Pay With Profits 1-Step Challenges, Maximum 3 Per Trader, Cannot Be Combined With Other Offers, Cashback Or Xp"
+    ],
+    "date_published": "2026-12-26",
+    "date_exp": "2026-12-28 07:00",
+    "event": "Christmas",
+    "last_verified": "2026-12-26",
+    "post_url": "https://propfirmdiscount.com/deals/pipfarm/pipfarm-80-off-pay-with-profits-1-step-christmas/",
+    "prop_firm": "PipFarm",
+    "prop_firm_slug": "pipfarm",
+    "standing_code": null,
+    "standing_discount": null,
+    "activation_link": "",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/pipfarm/"
+  },
+  {
     "deal_id": 14194,
     "title": "75% Off Every Account This Christmas Window",
     "offer_type": "coupon",
