@@ -1,23 +1,23 @@
 # PipFarm Discount Code, Deals History & Dataset
 
-PipFarm has no standing discount code. Its offers are campaigns, each with its own code, which the deal page shows — the newest is "83% Off 50K Instant Account for New Year 2027".
+PipFarm has no standing discount code. Its offers are campaigns, each with its own code, which the deal page shows — the newest is "75% Off Every Account, Double XP".
 
 - Code: none — PipFarm runs no standing discount code
 - Discounts: each offer is a campaign with its own code, stated on its deal page
-- Last deal published: 2026-12-30
+- Last deal published: 2026-12-31
 - GitHub repository: [PipFarm Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/pipfarm-deals)
 - Firm page: [PipFarm Page on PropFirmDiscount](https://propfirmdiscount.com/prop-firm/pipfarm/)
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 
-## Latest PipFarm deal: 83% Off 50K Instant Account for New Year 2027
+## Latest PipFarm deal: 75% Off Every Account, Double XP
 
-- Published: 2026-12-30
-- Offer ends: 2027-01-01 07:00
-- Offer: 83% off
+- Published: 2026-12-31
+- Offer ends: 2027-01-03 07:00
+- Offer: 75% off
 - Event: New Year's Eve
-- Scope: 50K Instant Account, New Year 2027, Maximum 3 Per Trader
+- Scope: All Accounts, New Year 2027, First 200 Orders, Maximum 3 Per Trader
 - Code: this deal carries its own limited-time campaign code, shown on the deal page below
-- Deal page: [PipFarm Deal Page](https://propfirmdiscount.com/deals/pipfarm/pipfarm-83-off-50k-instant-new-year-2027/)
+- Deal page: [PipFarm Deal Page](https://propfirmdiscount.com/deals/pipfarm/pipfarm-75-off-everything-new-year-2027/)
 
 ## PipFarm Discount Code & Deals History FAQ
 
@@ -27,18 +27,20 @@ PipFarm has no standing discount code. Its offers are campaigns, and each campai
 
 **How much is the current PipFarm deal?**
 
-**83% Off 50K Instant Account for New Year 2027** — published 2026-12-30. Offer ends: 2027-01-01 07:00. The offer is 83% off.
+**75% Off Every Account, Double XP** — published 2026-12-31. Offer ends: 2027-01-03 07:00. The offer is 75% off.
 
 ---
 
 ## PipFarm Deals History
 
-Total deals tracked: **84**
+Total deals tracked: **86**
 
-### 2026 (61 deals)
+### 2026 (63 deals)
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
+| 2026-12-31 | PipFarm: 75% Off Every Account, Double XP | 75% off | 2027-01-03 07:00 | New Year's Eve | [View Deal](https://propfirmdiscount.com/deals/pipfarm/pipfarm-75-off-everything-new-year-2027/) |
+| 2026-12-31 | PipFarm: 88% Off 5K Instant Account for $7 Christmas | 88% off | 2027-01-02 07:00 | Christmas | [View Deal](https://propfirmdiscount.com/deals/pipfarm/pipfarm-88-off-5k-instant-christmas/) |
 | 2026-12-30 | PipFarm: 83% Off 50K Instant Account for New Year 2027 | 83% off | 2027-01-01 07:00 | New Year's Eve | [View Deal](https://propfirmdiscount.com/deals/pipfarm/pipfarm-83-off-50k-instant-new-year-2027/) |
 | 2026-12-26 | PipFarm: Secret Santa, 80% Off 1-Step | 80% off | 2026-12-28 07:00 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/pipfarm/pipfarm-80-off-pay-with-profits-1-step-christmas/) |
 | 2026-12-24 | PipFarm: 75% Off Every Account This Christmas Window | 75% off | 2026-12-26 07:00 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/pipfarm/pipfarm-75-off-everything-christmas-48-hours/) |
