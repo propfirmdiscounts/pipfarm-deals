@@ -42,8 +42,8 @@ Total deals tracked: **84**
 | 2026-12-30 | PipFarm: 83% Off 50K Instant Account for New Year 2027 | 83% off | 2027-01-01 07:00 | New Year's Eve | [View Deal](https://propfirmdiscount.com/deals/pipfarm/pipfarm-83-off-50k-instant-new-year-2027/) |
 | 2026-12-26 | PipFarm: Secret Santa, 80% Off 1-Step | 80% off | 2026-12-28 07:00 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/pipfarm/pipfarm-80-off-pay-with-profits-1-step-christmas/) |
 | 2026-12-24 | PipFarm: 75% Off Every Account This Christmas Window | 75% off | 2026-12-26 07:00 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/pipfarm/pipfarm-75-off-everything-christmas-48-hours/) |
-| 2026-12-23 | PipFarm: Rank Free Upgrades You Choose | Free Rank Upgrades | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/pipfarm/pipfarm-rank-free-upgrades-30-day-pause/) |
-| 2026-12-23 | PipFarm: $20K Instant Account for $25 | $20K Instant for $25 | Limited time | Christmas | [View Deal](https://propfirmdiscount.com/deals/pipfarm/pipfarm-20k-instant-account-25-christmas/) |
+| 2026-12-23 | PipFarm: Rank Free Upgrades You Choose | Free Rank Upgrades | Ended | — | [View Deal](https://propfirmdiscount.com/deals/pipfarm/pipfarm-rank-free-upgrades-30-day-pause/) |
+| 2026-12-23 | PipFarm: $20K Instant Account for $25 | $20K Instant for $25 | Ended | Christmas | [View Deal](https://propfirmdiscount.com/deals/pipfarm/pipfarm-20k-instant-account-25-christmas/) |
 | 2026-12-23 | PipFarm: Holiday Bonus 50% Off Challenges | 50% off | 2027-01-02 | Christmas | [View Deal](https://propfirmdiscount.com/deals/pipfarm/pipfarm-holiday-bonus-50-off-any-challenge/) |
 | 2026-12-22 | PipFarm: $10K Instant 89% Off at $13 | Only $13 | 2026-12-24 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/pipfarm/pipfarm-10k-instant-13-christmas-89-off/) |
 | 2026-12-22 | PipFarm: Christmas 50% Off, 50% Credit Back | 50% off | 2026-12-23 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/pipfarm/pipfarm-christmas-50-off-50-cashback-credit/) |
