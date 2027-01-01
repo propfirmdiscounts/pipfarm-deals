@@ -41,7 +41,7 @@ Total deals tracked: **86**
 |---|---|---|---|---|---|
 | 2026-12-31 | PipFarm: 75% Off Every Account, Double XP | 75% off | 2027-01-03 07:00 | New Year's Eve | [View Deal](https://propfirmdiscount.com/deals/pipfarm/pipfarm-75-off-everything-new-year-2027/) |
 | 2026-12-31 | PipFarm: 88% Off 5K Instant Account for $7 Christmas | 88% off | 2027-01-02 07:00 | Christmas | [View Deal](https://propfirmdiscount.com/deals/pipfarm/pipfarm-88-off-5k-instant-christmas/) |
-| 2026-12-30 | PipFarm: 83% Off 50K Instant Account for New Year 2027 | 83% off | 2027-01-01 07:00 | New Year's Eve | [View Deal](https://propfirmdiscount.com/deals/pipfarm/pipfarm-83-off-50k-instant-new-year-2027/) |
+| 2026-12-30 | PipFarm: 83% Off 50K Instant Account for New Year 2027 | 83% off | 2027-01-01 07:00 (ended) | New Year's Eve | [View Deal](https://propfirmdiscount.com/deals/pipfarm/pipfarm-83-off-50k-instant-new-year-2027/) |
 | 2026-12-26 | PipFarm: Secret Santa, 80% Off 1-Step | 80% off | 2026-12-28 07:00 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/pipfarm/pipfarm-80-off-pay-with-profits-1-step-christmas/) |
 | 2026-12-24 | PipFarm: 75% Off Every Account This Christmas Window | 75% off | 2026-12-26 07:00 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/pipfarm/pipfarm-75-off-everything-christmas-48-hours/) |
 | 2026-12-23 | PipFarm: Rank Free Upgrades You Choose | Free Rank Upgrades | Ended | — | [View Deal](https://propfirmdiscount.com/deals/pipfarm/pipfarm-rank-free-upgrades-30-day-pause/) |
